@@ -1,0 +1,182 @@
+[11/07/2026 14:24] Bi Soryta (9036):
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-amber-50">
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 bg-white flex justify-center items-center z-50">
+        <div class="w-16 h-16 border-4 border-amber-700 border-t-transparent rounded-full animate-spin"></div>
+    </div>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full top-0 bg-white z-50">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-amber-800">☕ Coffee Shop</h1>
+
+            <ul class="hidden md:flex gap-6 font-semibold">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+           
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="min-h-screen flex items-center pt-28 pb-12">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-20">
+
+            <div data-aos="fade-right" class="max-w-xl">
+                <span class="text-[#3B5336] text-sm font-semibold tracking-widest uppercase block mb-3 ">
+                    Welcome To Our Cafe
+                </span>
+
+                <h1 class="text-4xl md:text-6xl font-serif font-bold mb-5 text-[#2C1A11] leading-tight">
+                    Fresh Coffee <br class="hiding md:block"> Everyday
+                </h1>
+
+                <p class="text-[#5C4D42] text-lg mb-8 leading-relaxed">
+                    Enjoy the best coffee experience with premium beans and professional baristas.
+                </p>
+
+                <button class="bg-amber-700 text-white px-6 py-3 rounded-lg hover:bg-amber-800">
+                    Order Now
+                </button>
+            </div>
+
+            <div data-aos="fade-left" class="flex justify-center md:justify-end">
+                <div class="relative max-w-md md:max-w-full">
+                   
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+                        class="rounded-3xl shadow-[0_20px_50px_rgba(45,64,41,0.15)] object-cover w-full h-[600px] hover:scale-[1.02] transition-transform duration-500"
+                        alt="Fresh Coffee and Plants">
+                </div>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="py-20">
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-12">
+                Our Menu
+            </h2>
+
+            <div id="menu-container" class="flex flex-wrap justify-center md:grid-cols-4 gap-8">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+
+            <h2 class="text-4xl font-bold mb-6">
+                About Us
+            </h2>
+
+            <p class="max-w-2xl mx-auto text-gray-600">
+                We serve high-quality coffee made from carefully selected beans.
+                Our mission is to create a warm and relaxing environment for everyone.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-20">
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-12">
+                Gallery
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <img src="https://i.pinimg.com/1200x/6e/53/40/6e53400d1980f594687ad73197dea862.jpg" class="rounded-xl">
+
+                <img src="https://i.pinimg.com/736x/d6/f7/3c/d6f73c6fda41c861b83c282cca15d59b.jpg" class="rounded-xl">
+
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" class="rounded-xl">
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contactForm" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-10">
+                Contact Us
+            </h2>
+
+            <form id="contactForm" class="max-w-xl mx-auto space-y-4">
+
+                <input type="text" id="name" placeholder="Your Name" class="w-full border p-3 rounded-lg">
+
+                <input type="email" id="email" placeholder="Your Email" class="w-full border p-3 rounded-lg">
+                <textarea type="message" id="message" placeholder="Message"
+                    class="w-full border p-3 rounded-lg">
+                </textarea>
+
+                <button class="bg-amber-700 text-white px-6 py-3 rounded-lg">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-white text-center py-6">
+        <div class="container mx-auto text-center">
+        
+            <h2 class="text-2xl font-bold">
+                ☕️ Coffee Shop
+            </h2>
+        
+            <p class="mt-2">
+                Email : coffee@gmail.com
+            </p>
+        
+            <p>
+                Phone : +855 78 99 46 19
+            </p>
+        
+            <p class="mt-2">
+                © 2026 Coffee Shop. All Rights Reserved.
+            </p>
+        
+        </div>
+    <button id="topBtn" class="fixed bottom-5 right-5 bg-amber-700 text-white p-3 rounded-full hidden"></button>
+       
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    
+
+
+</body>
+
+</html>
