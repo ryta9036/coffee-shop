@@ -1,26 +1,30 @@
-1. Coffee Shop Website
+#1. Coffee Shop Website
 
-* Description
+## Description
 A responsive coffee shop website built using HTML, Tailwind CSS and JavaScript.
 
-*Features
+## Features
 - Responsive Design
 - Hero Section
-- Dynamic Menu
+- Dynamic 
+- Form Validation
 - Gallery
 - Contact Form
 - Loading Animation
 - Scroll Animation
 
-*Technologies
+## Technologies
 - HTML
 - Tailwind CSS
 - JavaScript
 - Git
 - GitHub
 - Vercel
-* Screenshots
-(Add screenshots here)
+## Screenshots
 
-* Live Demo
-https://your-project.vercel.app
+
+## Live Demo
+-**vercel
+https://coffee-shop-blue-two.vercel.app/
+-**github respository
+https://github.com/ryta9036/coffee-shop
